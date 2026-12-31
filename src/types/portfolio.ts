@@ -95,7 +95,7 @@ export interface TimelineEntry {
   isPlaceholder?: boolean;
 }
 
-export interface AchievementItem {
+export interface CertificationItem {
   id: string;
   kind: 'Hackathon' | 'Award' | 'Certification' | 'Benchmark';
   title: string;
@@ -147,11 +147,11 @@ export interface PortfolioData {
     subtitle: string;
     entries: TimelineEntry[];
   };
-  achievements: {
+  certifications: {
     eyebrow: string;
     title: string;
     subtitle: string;
-    items: AchievementItem[];
+    items: CertificationItem[];
   };
   contact: ContactData;
 }

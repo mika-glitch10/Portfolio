@@ -2,7 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 
 export type Theme = 'dark' | 'light';
 
-const STORAGE_KEY = 'mika-portfolio-theme';
+const STORAGE_KEY = 'bhumika-portfolio-theme';
 
 function getInitialTheme(): Theme {
   if (typeof window === 'undefined') return 'dark';

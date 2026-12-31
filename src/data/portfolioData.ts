@@ -6,9 +6,9 @@ import type { PortfolioData } from '../types/portfolio';
  */
 export const portfolioData: PortfolioData = {
   brand: {
-    monogram: 'M',
-    wordmark: 'Mika',
-    copyrightOwner: 'Mika (Bhumika Chakraborty)',
+    monogram: 'B',
+    wordmark: 'Bhumika',
+    copyrightOwner: 'Bhumika (Bhumika Chakraborty)',
   },
 
   navigation: [
@@ -16,7 +16,7 @@ export const portfolioData: PortfolioData = {
     { label: 'Skills', href: '#skills' },
     { label: 'Projects', href: '#projects' },
     { label: 'Journey', href: '#timeline' },
-    { label: 'Achievements', href: '#achievements' },
+    { label: 'Certifications', href: '#certifications' },
     { label: 'Contact', href: '#contact' },
   ],
 
@@ -42,9 +42,9 @@ export const portfolioData: PortfolioData = {
   ],
 
   hero: {
-    name: 'Mika',
+    name: 'Bhumika',
     fullName: 'Bhumika Chakraborty',
-    badgeText: 'Seeking Full-Stack / Web Developer Internships',
+    badgeText: 'Turning problems into software',
     oneLineIntro:
       'Building full-stack AI applications, campus tools, and gig-economy platforms with clean architecture and measurable reliability.',
     animatedRoles: [
@@ -78,7 +78,7 @@ export const portfolioData: PortfolioData = {
     eyebrow: '01 / ABOUT',
     title: 'Product-minded engineering from idea to deployed build.',
     summary:
-      'Second-year B.Tech Computer Science Engineering student at SRM Institute of Science and Technology (CGPA 9.56), crafting full-stack AI products.',
+      'Second-year B.Tech Computer Science Engineering student at SRM Institute of Science and Technology, crafting full-stack AI products.',
     paragraphs: [
       'I focus on taking real-world workflows—from gig-worker contract review and medical supply redistribution to scoping ambiguous client briefs—and turning them into fast, testable web applications.',
       'Across three live deployments on Vercel, I have worked end-to-end with React, TypeScript, FastAPI, Flask, SQLAlchemy, Supabase, and structured Gemini and Claude API pipelines.',
@@ -106,7 +106,7 @@ export const portfolioData: PortfolioData = {
     quickSnapshot: {
       label: 'AT A GLANCE',
       items: [
-        { key: 'Name', value: 'Mika (Bhumika Chakraborty)' },
+        { key: 'Name', value: 'Bhumika (Bhumika Chakraborty)' },
         { key: 'Degree', value: 'B.Tech CSE (Software Eng.)' },
         { key: 'Institution', value: 'SRM IST, Kattankulathur' },
         { key: 'Base', value: 'Kolkata / Chennai, India' },
@@ -170,7 +170,7 @@ export const portfolioData: PortfolioData = {
           { name: 'Gemini API' },
           { name: 'Structured LLM Output' },
           { name: 'Demand Forecasting (statsmodels)' },
-          { name: '[Other Skills Placeholder]', isPlaceholder: true },
+
         ],
       },
     ],
@@ -189,7 +189,7 @@ export const portfolioData: PortfolioData = {
         category: 'Hackathon Project · Web & Android',
         featured: true,
         description:
-          'Multi-pass contract analysis platform built with Flask and Claude API featuring risk scoring, a negotiation kit, and a lawyer marketplace.',
+          'Multi-pass contract analysis platform built with Flask and Claude API featuring risk scoring, and a negotiation kit.',
         highlights: [
           'Shipped across two platforms: a live Vercel web app with Supabase magic-link authentication and an Android APK built with Capacitor.',
           'Scored 97 Performance, 94 Accessibility, 96 Best Practices, and 100 SEO in a Lighthouse audit of the live site.',
@@ -240,16 +240,32 @@ export const portfolioData: PortfolioData = {
     subtitle: 'Switch tracks or expand milestones to inspect responsibilities, activities, and academics.',
     entries: [
       {
+        id: 'Internship-InAmigos Foundation',
+        track: 'experience',
+        title: 'Web Developer Intern',
+        organization: 'InAmigos Foundation',
+        period: '29/12/2026-11/01/2027',
+        highlightBadge: 'Current',
+        summary:
+          'Web Development Intern at InAmigos Foundation.',
+        details: [
+          'Selected for a two weeks remote internship.',
+          'Expected to take part in team meetings, discussions and activities.',
+          'Responsible for completing assigned tasks on time and with care.',
+        ],
+        isPlaceholder: true,
+      },
+      {
         id: 'team-envision',
         track: 'experience',
         title: 'Member',
         organization: 'Team Envision (SRMIST)',
         period: 'Present',
         location: 'Kattankulathur',
-        highlightBadge: 'Campus Technical Team',
+        highlightBadge: 'Aaruush Technical Team',
         summary: 'Active member of Team Envision at SRM Institute of Science and Technology.',
         details: [
-          '[Placeholder: Add your specific sub-team, role, and engineering contributions in Team Envision]',
+          'working in the AI/ML domain, contributed in 2 projects of Team Envision',
         ],
         isPlaceholder: true,
       },
@@ -266,33 +282,8 @@ export const portfolioData: PortfolioData = {
           'Built FreelanceShield (Flask, Claude API, Supabase, Capacitor) and co-built BriefReady (React 19, FastAPI, Gemini API).',
         ],
       },
-      {
-        id: 'interact-club',
-        track: 'experience',
-        title: 'Volunteer',
-        organization: 'Interact Club (Rotary Sponsored)',
-        period: '2023 – 2024',
-        location: 'Kolkata, West Bengal',
-        highlightBadge: 'Leadership & Outreach',
-        summary: 'Organized and supported community outreach and sustainability drives.',
-        details: [
-          'Collaborated with student volunteers on local sustainability initiatives and community programs.',
-        ],
-      },
-      {
-        id: 'internship-placeholder',
-        track: 'experience',
-        title: 'Full-Stack / Web Developer Intern',
-        organization: '[Internship Placeholder — Target Role]',
-        period: 'Seeking Opportunities',
-        highlightBadge: 'Open to Internships',
-        summary:
-          'Placeholder entry for upcoming software engineering / full-stack development internships.',
-        details: [
-          '[Placeholder: Add company name, internship duration, and key deliverables once completed]',
-        ],
-        isPlaceholder: true,
-      },
+
+
       {
         id: 'srmist-btech',
         track: 'education',
@@ -309,6 +300,19 @@ export const portfolioData: PortfolioData = {
         ],
       },
       {
+        id: 'interact-club',
+        track: 'experience',
+        title: 'Volunteer',
+        organization: 'Interact Club (Rotary Sponsored)',
+        period: '2023 – 2024',
+        location: 'Kolkata, West Bengal',
+        highlightBadge: 'Leadership & Outreach',
+        summary: 'Organized and supported community outreach and sustainability drives.',
+        details: [
+          'Collaborated with student volunteers on local sustainability initiatives and community programs.',
+        ],
+      },
+      {
         id: 'bdmi-xii',
         track: 'education',
         title: 'Class XII, Science',
@@ -322,40 +326,39 @@ export const portfolioData: PortfolioData = {
     ],
   },
 
-  achievements: {
-    eyebrow: '05 / ACHIEVEMENTS & CERTIFICATIONS',
-    title: 'Verified milestones & open credential slots.',
+  certifications: {
+    eyebrow: '05 / CERTIFICATIONS',
+    title: 'Verified Certifications',
     subtitle:
-      'Only verified benchmarks are listed below; clear placeholders mark slots for upcoming awards and certifications.',
+      'Only verified certificates are listed below; check Linkedin Licenses and certifications section for attached media.',
     items: [
       {
-        id: 'lighthouse-benchmark',
-        kind: 'Benchmark',
-        title: '97 / 94 / 96 / 100 Lighthouse Audit',
-        issuer: 'FreelanceShield Live Deployment',
-        date: 'Vercel Production',
-        description:
-          'Achieved 97 Performance, 94 Accessibility, 96 Best Practices, and 100 SEO on the deployed FreelanceShield web app.',
-      },
-      {
-        id: 'hackathon-award-placeholder',
-        kind: 'Hackathon',
-        title: '[Hackathon Award / Finalist Placeholder]',
-        issuer: '[Event / Organizer Name]',
-        date: '[Month Year]',
-        description:
-          '[Placeholder: Add official hackathon rank, prize track, or recognition once awarded.]',
-        isPlaceholder: true,
-      },
-      {
-        id: 'certification-placeholder',
+        id: 'AICTE Eduskills AI-ML Virtual Internship',
         kind: 'Certification',
-        title: '[Technical Certification Placeholder]',
-        issuer: '[Provider — e.g., AWS / Google / Meta / DeepLearning.AI]',
-        date: '[Month Year]',
+        title: 'AI-ML Virtual Internship',
+        issuer: 'AICTE · Eduskills',
+        date: 'October-December 2025',
         description:
-          '[Placeholder: Add verified credential title, issuing body, and credential URL.]',
-        isPlaceholder: true,
+          'Completed an AICTE AI-ML Virtual Internship covering Tensorflow, with hands-on work.',
+      },
+      {
+        id: 'hackathon-participation',
+        kind: 'Hackathon',
+        title: 'HACKHAZARDS 26: Certificate of Participation',
+        issuer: 'NAMESPACE',
+        date: '07/2026',
+        description:
+          'Participated in HACKHAZARDS 26, building FreelanceShield, an AI Legal Rights Assistant for Freelancers & Gig Workers.',
+      },
+      {
+        id: 'certification',
+        kind: 'Certification',
+        title: 'SRMIST certified DevOps workshop',
+        issuer: 'SRMIST',
+        date: '02/2026',
+        description:
+          'Attended a workshop on DevOps covering fundamentals, tools, and best practices.',
+
       },
     ],
   },

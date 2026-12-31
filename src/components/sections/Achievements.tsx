@@ -1,43 +1,42 @@
 import { Award, BadgeCheck, Gauge, Trophy } from 'lucide-react';
 import { portfolioData } from '../../data/portfolioData';
-import type { AchievementItem } from '../../types/portfolio';
+import type { CertificationItem } from '../../types/portfolio';
 import { GlassCard } from '../ui/GlassCard';
 import { SectionHeader } from '../ui/SectionHeader';
 
-const KIND_ICONS: Record<AchievementItem['kind'], typeof Award> = {
+const KIND_ICONS: Record<CertificationItem['kind'], typeof Award> = {
   Benchmark: Gauge,
   Hackathon: Trophy,
   Award: Award,
   Certification: BadgeCheck,
 };
 
-export function Achievements() {
-  const { achievements } = portfolioData;
+export function Certifications() {
+  const { certifications } = portfolioData;
 
   return (
     <section
-      id="achievements"
-      aria-labelledby="achievements-heading"
+      id="certifications"
+      aria-labelledby="certifications-heading"
       className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16"
     >
       <SectionHeader
-        eyebrow={achievements.eyebrow}
-        title={achievements.title}
-        subtitle={achievements.subtitle}
-        id="achievements-heading"
+        eyebrow={certifications.eyebrow}
+        title={certifications.title}
+        subtitle={certifications.subtitle}
+        id="certifications-heading"
       />
 
       <div className="grid grid-cols-1 gap-4 md:grid-cols-3 lg:gap-5">
-        {achievements.items.map((item, index) => {
+        {certifications.items.map((item, index) => {
           const Icon = KIND_ICONS[item.kind];
           return (
             <GlassCard
               key={item.id}
               delay={index * 0.05}
               as="article"
-              className={`flex flex-col justify-between p-6 ${
-                item.isPlaceholder ? 'border-dashed border-accent/35' : ''
-              }`}
+              className={`flex flex-col justify-between p-6 ${item.isPlaceholder ? 'border-dashed border-accent/35' : ''
+                }`}
             >
               <div className="space-y-4">
                 <div className="flex items-center justify-between gap-2">

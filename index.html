@@ -1,63 +1,57 @@
 <!doctype html>
 <html lang="en" class="dark">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mika | Full-Stack Web Developer &amp; B.Tech CSE Student</title>
-    <meta
-      name="description"
-      content="Portfolio of Mika (Bhumika Chakraborty) — Full-Stack Web Developer and B.Tech CSE (Software Engineering) student building AI/ML applications, campus tools, and gig-economy platforms."
-    />
-    <meta
-      name="keywords"
-      content="Mika, Bhumika Chakraborty, Full-Stack Developer, React, FastAPI, Flask, TypeScript, AI/ML, Portfolio, SRMIST"
-    />
-    <meta name="author" content="Mika (Bhumika Chakraborty)" />
-    <meta name="theme-color" content="#06080D" />
 
-    <!-- Open Graph -->
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="Mika | Full-Stack Web Developer &amp; B.Tech CSE Student" />
-    <meta
-      property="og:description"
-      content="Full-Stack Web Developer building production AI/ML web applications with React, TypeScript, FastAPI, Flask, and LLM APIs."
-    />
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bhumika | Full-Stack Web Developer &amp; B.Tech CSE Student</title>
+  <meta name="description"
+    content="Portfolio of Bhumika (Bhumika Chakraborty) — Full-Stack Web Developer and B.Tech CSE (Software Engineering) student building AI/ML applications, campus tools, and gig-economy platforms." />
+  <meta name="keywords"
+    content="Bhumika, Bhumika Chakraborty, Full-Stack Developer, React, FastAPI, Flask, TypeScript, AI/ML, Portfolio, SRMIST" />
+  <meta name="author" content="Bhumika (Bhumika Chakraborty)" />
+  <meta name="theme-color" content="#06080D" />
 
-    <!-- Twitter -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Mika | Full-Stack Web Developer" />
-    <meta
-      name="twitter:description"
-      content="Full-Stack Web Developer &amp; B.Tech CSE student crafting AI/ML, campus, and gig-economy products."
-    />
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Bhumika | Full-Stack Web Developer &amp; B.Tech CSE Student" />
+  <meta property="og:description"
+    content="Full-Stack Web Developer building production AI/ML web applications with React, TypeScript, FastAPI, Flask, and LLM APIs." />
 
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Bhumika | Full-Stack Web Developer" />
+  <meta name="twitter:description"
+    content="Full-Stack Web Developer &amp; B.Tech CSE student crafting AI/ML, campus, and gig-economy products." />
 
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
-      rel="stylesheet"
-    />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
-    <!-- Prevent theme flash before React mounts -->
-    <script>
-      (function () {
-        try {
-          var stored = localStorage.getItem('mika-portfolio-theme');
-          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-          var theme = stored === 'light' || stored === 'dark' ? stored : prefersDark ? 'dark' : 'dark';
-          document.documentElement.classList.remove('light', 'dark');
-          document.documentElement.classList.add(theme);
-          var meta = document.querySelector('meta[name="theme-color"]');
-          if (meta) meta.setAttribute('content', theme === 'dark' ? '#06080D' : '#F4F7FB');
-        } catch (e) {}
-      })();
-    </script>
-  </head>
-  <body class="bg-canvas text-ink antialiased selection:bg-accent/25 selection:text-ink">
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Prevent theme flash before React mounts -->
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem('bhumika-portfolio-theme');
+        var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = stored === 'light' || stored === 'dark' ? stored : prefersDark ? 'dark' : 'dark';
+        document.documentElement.classList.remove('light', 'dark');
+        document.documentElement.classList.add(theme);
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', theme === 'dark' ? '#06080D' : '#F4F7FB');
+      } catch (e) { }
+    })();
+  </script>
+</head>
+
+<body class="bg-canvas text-ink antialiased selection:bg-accent/25 selection:text-ink">
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+
 </html>
